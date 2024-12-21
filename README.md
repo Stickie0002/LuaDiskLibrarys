@@ -24,3 +24,11 @@ that can be hard to me solve
 # Why its created
 
 To get free scan your disk to project work or something.
+
+# x84 Will be?
+
+I dont know but i will see
+
+# More Updates will be?
+
+ill see
