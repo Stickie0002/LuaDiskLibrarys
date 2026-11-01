@@ -32,3 +32,7 @@ I dont know but i will see
 # More Updates will be?
 
 ill see
+
+# 2026-11-02 News
+
+fuck this shit, this is shit
