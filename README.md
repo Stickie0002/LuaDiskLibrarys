@@ -23,16 +23,16 @@ that can be hard to me solve
 
 # Why its created
 
-To get free scan your disk to project work or something.
+To get free scan your disk to project work or something. (brro your check typing)
 
 # x84 Will be?
 
-I dont know but i will see
+I dont know but i will see (theres no x84 XD)
 
 # More Updates will be?
 
-ill see
+ill see (no)
 
-# 2026-11-02 News
+# 2026-12-02 News
 
-fuck this shit, this is shit
+this stuff will not work, me 9 year old idiot was thinking that this is working 
